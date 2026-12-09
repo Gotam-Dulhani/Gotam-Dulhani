@@ -56,9 +56,13 @@ I build reliable web applications at Astrik with .NET, ASP.NET Core, React.js, a
 
 ## 📊 GitHub Stats
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Gotam-Dulhani&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gotam-Dulhani&layout=compact&theme=transparent&hide_border=true" alt="Top languages" height="160" />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gotam-Dulhani&theme=github_dark" alt="GitHub profile summary" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Gotam-Dulhani&theme=dark&hide_border=true" alt="GitHub contribution streak" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gotam-Dulhani&theme=github_dark" alt="Repos per language" height="165" />
 </p>
 
 ---
