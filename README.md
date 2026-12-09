@@ -1,14 +1,14 @@
-# Hi, I'm Gotam Dulhani 👋
+<p align="center">
+  <img src="./assets/profile-banner.png" alt="Gotam Dulhani — Software Engineer @ Astrik" width="100%" />
+</p>
 
-**Software Engineer @ Astrik | .NET · React · SQL | AI/ML & GenAI**
-
-I build reliable web applications at Astrik with .NET, ASP.NET Core, React.js, and SQL — and I build AI-powered products on the side (LLMs, RAG, agents, applied ML).
-
-<p>
+<p align="center">
   <a href="https://www.linkedin.com/in/gotam-dulhani-47b35b289"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://gotam-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:ghotamdulhani123@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+I build reliable web applications at Astrik with .NET, ASP.NET Core, React.js, and SQL — and I build AI-powered products on the side (LLMs, RAG, agents, applied ML).
 
 ---
 
